@@ -1,0 +1,80 @@
+,IP,DATE,URL,script_tag_dictionary,title_tag,main_menu,all_paragraph_content,new_main_menu,cleaned_url
+0,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python.org,Welcome to Python.org,About,"Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience. ",About,https://www.python.org/psf/
+1,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,Python Training,Applications,"The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3",Downloads,https://docs.python.org
+2,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://analytics.python.org/js/script.outbound-links.js,Python Training,Quotes,"Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3",Documentation,https://pypi.org/
+3,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Getting Started,"Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.",Community,https://psfmember.org/civicrm/contribute/transact?reset=1&id=2
+4,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Help,"Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3",Success Stories,https://www.linkedin.com/company/python-software-foundation/
+5,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Python Brochure,"Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.",News,https://fosstodon.org/@ThePSF
+6,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Downloads,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,Events,https://twitter.com/ThePSF
+7,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Python Training,Python Training,All releases,"Whether you're new to programming or an experienced developer, it's easy to learn and use Python.",Python Training,http://brochure.getpython.info/
+8,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Source code,Start with our Beginner’s Guide,Python Training,https://docs.python.org/3/license.html
+9,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Windows,Python source code and installers are available for download for all versions!,Python Training,https://wiki.python.org/moin/BeginnersGuide
+10,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,macOS,Latest: Python 3.13.7,Python Training,https://devguide.python.org/
+11,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Android,"Documentation for Python's standard library, along with tutorials and guides, are available online.",Python Training,https://docs.python.org/faq/
+12,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Other Platforms,docs.python.org,Python Training,http://wiki.python.org/moin/Languages
+13,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Python Training,Python Training,License,Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.,Python Training,https://peps.python.org
+14,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Alternative Implementations,jobs.python.org,Python Training,https://wiki.python.org/moin/PythonBooks
+15,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Documentation,More,Python Training,https://wiki.python.org/moin/
+16,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Docs,More,Python Training,http://pyfound.blogspot.com/
+17,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Audio/Visual Talks,More,Python Training,http://pycon.blogspot.com/
+18,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Beginner's Guide,Lincoln Loop: Building a sustainable business inspired by Python’s ethos by Peter Baumgartner,Python Training,http://planetpython.org/
+19,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Python Training,Python Training,Developer's Guide,More,Python Training,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+20,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,FAQ,"The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more ",Python Training,http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+21,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Non-English Docs,"
+Become a Member
+Donate to the PSF
+",Python Training,https://docs.python.org
+22,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,PEP Index,"
+Copyright ©2001-2025.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+",Python Training,https://blog.python.org
+23,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Python Training,Python Training,Python Books,Python Training,Python Training,https://pyfound.blogspot.com/2025/09/the-2025-psf-board-election-is-open.html
+24,,,,Python Training,Python Training,Python Essays,Python Training,Python Training,https://pyfound.blogspot.com/2025/08/pypistats-org-is-now-operated-by-the-psf.html
+25,,,,Python Training,Python Training,Community,Python Training,Python Training,https://pyfound.blogspot.com/2025/08/the-2024-python-developer-survey.html
+26,,,,Python Training,Python Training,Diversity,Python Training,Python Training,https://pythoninsider.blogspot.com/2025/08/python-3140rc2-and-3137-are-go.html
+27,,,,Python Training,Python Training,Mailing Lists,Python Training,Python Training,https://pyfound.blogspot.com/2025/08/announcing-psf-board-candidates-for-2025.html
+28,,,,Python Training,Python Training,IRC,Python Training,Python Training,http://www.djangoproject.com/
+29,,,,Python Training,Python Training,Forums,Python Training,Python Training,http://www.pylonsproject.org/
+30,,,,Python Training,Python Training,PSF Annual Impact Report,Python Training,Python Training,http://bottlepy.org
+31,,,,Python Training,Python Training,Python Conferences,Python Training,Python Training,http://tornadoweb.org
+32,,,,Python Training,Python Training,Special Interest Groups,Python Training,Python Training,http://flask.pocoo.org/
+33,,,,Python Training,Python Training,Python Logo,Python Training,Python Training,http://www.web2py.com/
+34,,,,Python Training,Python Training,Python Wiki,Python Training,Python Training,http://wiki.python.org/moin/TkInter
+35,,,,Python Training,Python Training,Code of Conduct,Python Training,Python Training,https://wiki.gnome.org/Projects/PyGObject
+36,,,,Python Training,Python Training,Community Awards,Python Training,Python Training,http://www.riverbankcomputing.co.uk/software/pyqt/intro
+37,,,,Python Training,Python Training,Get Involved,Python Training,Python Training,https://wiki.qt.io/PySide
+38,,,,Python Training,Python Training,Shared Stories,Python Training,Python Training,https://kivy.org/
+39,,,,Python Training,Python Training,Success Stories,Python Training,Python Training,http://www.wxpython.org/
+40,,,,Python Training,Python Training,Arts,Python Training,Python Training,https://dearpygui.readthedocs.io/en/latest/
+41,,,,Python Training,Python Training,Business,Python Training,Python Training,http://www.scipy.org
+42,,,,Python Training,Python Training,Education,Python Training,Python Training,http://pandas.pydata.org/
+43,,,,Python Training,Python Training,Engineering,Python Training,Python Training,http://ipython.org
+44,,,,Python Training,Python Training,Government,Python Training,Python Training,http://buildbot.net/
+45,,,,Python Training,Python Training,Scientific,Python Training,Python Training,http://trac.edgewall.org/
+46,,,,Python Training,Python Training,Software Development,Python Training,Python Training,http://roundup.sourceforge.net/
+47,,,,Python Training,Python Training,News,Python Training,Python Training,http://www.ansible.com
+48,,,,Python Training,Python Training,Python News,Python Training,Python Training,https://saltproject.io
+49,,,,Python Training,Python Training,PSF Newsletter,Python Training,Python Training,https://www.openstack.org
+50,,,,Python Training,Python Training,PSF News,Python Training,Python Training,https://xon.sh
+51,,,,Python Training,Python Training,PyCon US News,Python Training,Python Training,http://brochure.getpython.info/
+52,,,,Python Training,Python Training,News from the Community,Python Training,Python Training,https://docs.python.org/3/license.html
+53,,,,Python Training,Python Training,Events,Python Training,Python Training,https://wiki.python.org/moin/BeginnersGuide
+54,,,,Python Training,Python Training,Python Events,Python Training,Python Training,https://devguide.python.org/
+55,,,,Python Training,Python Training,User Group Events,Python Training,Python Training,https://docs.python.org/faq/
+56,,,,Python Training,Python Training,Python Events Archive,Python Training,Python Training,http://wiki.python.org/moin/Languages
+57,,,,Python Training,Python Training,User Group Events Archive,Python Training,Python Training,https://peps.python.org
+58,,,,Python Training,Python Training,Submit an Event,Python Training,Python Training,https://wiki.python.org/moin/PythonBooks
+59,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://wiki.python.org/moin/
+60,,,,Python Training,Python Training,Python Training,Python Training,Python Training,http://pyfound.blogspot.com/
+61,,,,Python Training,Python Training,Python Training,Python Training,Python Training,http://pycon.blogspot.com/
+62,,,,Python Training,Python Training,Python Training,Python Training,Python Training,http://planetpython.org/
+63,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+64,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://devguide.python.org/
+65,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://github.com/python/cpython/issues
+66,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://mail.python.org/mailman/listinfo/python-dev
+67,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://github.com/python/pythondotorg/issues
+68,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://status.python.org/
+69,,,,Python Training,Python Training,Python Training,Python Training,Python Training,https://policies.python.org/python.org/Privacy-Notice/

@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8'?>
+<data>
+  <row>
+    <index>0</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>python.org</script_tag_dictionary>
+    <title_tag>Welcome to Python.org</title_tag>
+    <main_menu>About</main_menu>
+    <all_paragraph_content>Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience. </all_paragraph_content>
+    <new_main_menu>About</new_main_menu>
+    <cleaned_url>https://www.python.org/psf/</cleaned_url>
+  </row>
+  <row>
+    <index>1</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF</URL>
+    <script_tag_dictionary/>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Applications</main_menu>
+    <all_paragraph_content>The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3</all_paragraph_content>
+    <new_main_menu>Downloads</new_main_menu>
+    <cleaned_url>https://docs.python.org</cleaned_url>
+  </row>
+  <row>
+    <index>2</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>https://analytics.python.org/js/script.outbound-links.js</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Quotes</main_menu>
+    <all_paragraph_content>Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3</all_paragraph_content>
+    <new_main_menu>Documentation</new_main_menu>
+    <cleaned_url>https://pypi.org/</cleaned_url>
+  </row>
+  <row>
+    <index>3</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Getting Started</main_menu>
+    <all_paragraph_content>Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.</all_paragraph_content>
+    <new_main_menu>Community</new_main_menu>
+    <cleaned_url>https://psfmember.org/civicrm/contribute/transact?reset=1&amp;id=2</cleaned_url>
+  </row>
+  <row>
+    <index>4</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Help</main_menu>
+    <all_paragraph_content>Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3</all_paragraph_content>
+    <new_main_menu>Success Stories</new_main_menu>
+    <cleaned_url>https://www.linkedin.com/company/python-software-foundation/</cleaned_url>
+  </row>
+  <row>
+    <index>5</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Brochure</main_menu>
+    <all_paragraph_content>Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.</all_paragraph_content>
+    <new_main_menu>News</new_main_menu>
+    <cleaned_url>https://fosstodon.org/@ThePSF</cleaned_url>
+  </row>
+  <row>
+    <index>6</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Downloads</main_menu>
+    <all_paragraph_content>Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More</all_paragraph_content>
+    <new_main_menu>Events</new_main_menu>
+    <cleaned_url>https://twitter.com/ThePSF</cleaned_url>
+  </row>
+  <row>
+    <index>7</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>All releases</main_menu>
+    <all_paragraph_content>Whether you're new to programming or an experienced developer, it's easy to learn and use Python.</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://brochure.getpython.info/</cleaned_url>
+  </row>
+  <row>
+    <index>8</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Source code</main_menu>
+    <all_paragraph_content>Start with our Beginner’s Guide</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://docs.python.org/3/license.html</cleaned_url>
+  </row>
+  <row>
+    <index>9</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Windows</main_menu>
+    <all_paragraph_content>Python source code and installers are available for download for all versions!</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/BeginnersGuide</cleaned_url>
+  </row>
+  <row>
+    <index>10</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>macOS</main_menu>
+    <all_paragraph_content>Latest: Python 3.13.7</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://devguide.python.org/</cleaned_url>
+  </row>
+  <row>
+    <index>11</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Android</main_menu>
+    <all_paragraph_content>Documentation for Python's standard library, along with tutorials and guides, are available online.</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://docs.python.org/faq/</cleaned_url>
+  </row>
+  <row>
+    <index>12</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Other Platforms</main_menu>
+    <all_paragraph_content>docs.python.org</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://wiki.python.org/moin/Languages</cleaned_url>
+  </row>
+  <row>
+    <index>13</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>License</main_menu>
+    <all_paragraph_content>Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://peps.python.org</cleaned_url>
+  </row>
+  <row>
+    <index>14</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Alternative Implementations</main_menu>
+    <all_paragraph_content>jobs.python.org</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/PythonBooks</cleaned_url>
+  </row>
+  <row>
+    <index>15</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Documentation</main_menu>
+    <all_paragraph_content>More</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/</cleaned_url>
+  </row>
+  <row>
+    <index>16</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Docs</main_menu>
+    <all_paragraph_content>More</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://pyfound.blogspot.com/</cleaned_url>
+  </row>
+  <row>
+    <index>17</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Audio/Visual Talks</main_menu>
+    <all_paragraph_content>More</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://pycon.blogspot.com/</cleaned_url>
+  </row>
+  <row>
+    <index>18</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Beginner's Guide</main_menu>
+    <all_paragraph_content>Lincoln Loop: Building a sustainable business inspired by Python’s ethos by Peter Baumgartner</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://planetpython.org/</cleaned_url>
+  </row>
+  <row>
+    <index>19</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Developer's Guide</main_menu>
+    <all_paragraph_content>More</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event</cleaned_url>
+  </row>
+  <row>
+    <index>20</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>FAQ</main_menu>
+    <all_paragraph_content>The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more </all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator</cleaned_url>
+  </row>
+  <row>
+    <index>21</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Non-English Docs</main_menu>
+    <all_paragraph_content>
+Become a Member
+Donate to the PSF
+</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://docs.python.org</cleaned_url>
+  </row>
+  <row>
+    <index>22</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>PEP Index</main_menu>
+    <all_paragraph_content>
+Copyright ©2001-2025.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://blog.python.org</cleaned_url>
+  </row>
+  <row>
+    <index>23</index>
+    <IP>123.123.123.123</IP>
+    <DATE>26/Apr/2000</DATE>
+    <URL>http://www.jafsoft.com/asctortf/</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Books</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://pyfound.blogspot.com/2025/09/the-2025-psf-board-election-is-open.html</cleaned_url>
+  </row>
+  <row>
+    <index>24</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Essays</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://pyfound.blogspot.com/2025/08/pypistats-org-is-now-operated-by-the-psf.html</cleaned_url>
+  </row>
+  <row>
+    <index>25</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Community</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://pyfound.blogspot.com/2025/08/the-2024-python-developer-survey.html</cleaned_url>
+  </row>
+  <row>
+    <index>26</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Diversity</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://pythoninsider.blogspot.com/2025/08/python-3140rc2-and-3137-are-go.html</cleaned_url>
+  </row>
+  <row>
+    <index>27</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Mailing Lists</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://pyfound.blogspot.com/2025/08/announcing-psf-board-candidates-for-2025.html</cleaned_url>
+  </row>
+  <row>
+    <index>28</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>IRC</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.djangoproject.com/</cleaned_url>
+  </row>
+  <row>
+    <index>29</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Forums</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.pylonsproject.org/</cleaned_url>
+  </row>
+  <row>
+    <index>30</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>PSF Annual Impact Report</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://bottlepy.org</cleaned_url>
+  </row>
+  <row>
+    <index>31</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Conferences</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://tornadoweb.org</cleaned_url>
+  </row>
+  <row>
+    <index>32</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Special Interest Groups</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://flask.pocoo.org/</cleaned_url>
+  </row>
+  <row>
+    <index>33</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Logo</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.web2py.com/</cleaned_url>
+  </row>
+  <row>
+    <index>34</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Wiki</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://wiki.python.org/moin/TkInter</cleaned_url>
+  </row>
+  <row>
+    <index>35</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Code of Conduct</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.gnome.org/Projects/PyGObject</cleaned_url>
+  </row>
+  <row>
+    <index>36</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Community Awards</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.riverbankcomputing.co.uk/software/pyqt/intro</cleaned_url>
+  </row>
+  <row>
+    <index>37</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Get Involved</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.qt.io/PySide</cleaned_url>
+  </row>
+  <row>
+    <index>38</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Shared Stories</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://kivy.org/</cleaned_url>
+  </row>
+  <row>
+    <index>39</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Success Stories</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.wxpython.org/</cleaned_url>
+  </row>
+  <row>
+    <index>40</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Arts</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://dearpygui.readthedocs.io/en/latest/</cleaned_url>
+  </row>
+  <row>
+    <index>41</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Business</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.scipy.org</cleaned_url>
+  </row>
+  <row>
+    <index>42</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Education</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://pandas.pydata.org/</cleaned_url>
+  </row>
+  <row>
+    <index>43</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Engineering</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://ipython.org</cleaned_url>
+  </row>
+  <row>
+    <index>44</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Government</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://buildbot.net/</cleaned_url>
+  </row>
+  <row>
+    <index>45</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Scientific</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://trac.edgewall.org/</cleaned_url>
+  </row>
+  <row>
+    <index>46</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Software Development</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://roundup.sourceforge.net/</cleaned_url>
+  </row>
+  <row>
+    <index>47</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>News</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://www.ansible.com</cleaned_url>
+  </row>
+  <row>
+    <index>48</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python News</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://saltproject.io</cleaned_url>
+  </row>
+  <row>
+    <index>49</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>PSF Newsletter</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://www.openstack.org</cleaned_url>
+  </row>
+  <row>
+    <index>50</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>PSF News</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://xon.sh</cleaned_url>
+  </row>
+  <row>
+    <index>51</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>PyCon US News</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://brochure.getpython.info/</cleaned_url>
+  </row>
+  <row>
+    <index>52</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>News from the Community</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://docs.python.org/3/license.html</cleaned_url>
+  </row>
+  <row>
+    <index>53</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Events</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/BeginnersGuide</cleaned_url>
+  </row>
+  <row>
+    <index>54</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Events</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://devguide.python.org/</cleaned_url>
+  </row>
+  <row>
+    <index>55</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>User Group Events</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://docs.python.org/faq/</cleaned_url>
+  </row>
+  <row>
+    <index>56</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Events Archive</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://wiki.python.org/moin/Languages</cleaned_url>
+  </row>
+  <row>
+    <index>57</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>User Group Events Archive</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://peps.python.org</cleaned_url>
+  </row>
+  <row>
+    <index>58</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Submit an Event</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/PythonBooks</cleaned_url>
+  </row>
+  <row>
+    <index>59</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/</cleaned_url>
+  </row>
+  <row>
+    <index>60</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://pyfound.blogspot.com/</cleaned_url>
+  </row>
+  <row>
+    <index>61</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://pycon.blogspot.com/</cleaned_url>
+  </row>
+  <row>
+    <index>62</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>http://planetpython.org/</cleaned_url>
+  </row>
+  <row>
+    <index>63</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event</cleaned_url>
+  </row>
+  <row>
+    <index>64</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://devguide.python.org/</cleaned_url>
+  </row>
+  <row>
+    <index>65</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://github.com/python/cpython/issues</cleaned_url>
+  </row>
+  <row>
+    <index>66</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://mail.python.org/mailman/listinfo/python-dev</cleaned_url>
+  </row>
+  <row>
+    <index>67</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://github.com/python/pythondotorg/issues</cleaned_url>
+  </row>
+  <row>
+    <index>68</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://status.python.org/</cleaned_url>
+  </row>
+  <row>
+    <index>69</index>
+    <IP>Python Training</IP>
+    <DATE>Python Training</DATE>
+    <URL>Python Training</URL>
+    <script_tag_dictionary>Python Training</script_tag_dictionary>
+    <title_tag>Python Training</title_tag>
+    <main_menu>Python Training</main_menu>
+    <all_paragraph_content>Python Training</all_paragraph_content>
+    <new_main_menu>Python Training</new_main_menu>
+    <cleaned_url>https://policies.python.org/python.org/Privacy-Notice/</cleaned_url>
+  </row>
+</data>
